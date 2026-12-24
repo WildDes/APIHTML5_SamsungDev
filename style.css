@@ -1,48 +1,15 @@
-body {
-    margin: 0;
-    font-family: 'Arial', 'Arial Sans Regular', 'Arial Grande', 'Arial Sans Unicode', Geneva, Verdana, sans-serif;
-    color: deepskyblue;
-    user-select: none;
-}
-
-h1, h2{
-    text-align: center;
-}
-
-#contenedorCarga{
-    margin: auto;
-    padding: 1em;
-    max-width: 50%;
-    background-color: deepskyblue;
-    color: white;
-    text-align: center;
-}
-
-#contenedorVideo{
-    visibility: hidden;
-    margin: auto;
-    padding: 1em;
-    max-width: 50%;
-    text-align: center;
-}
-
-button {
-    font-family: Verdana;
-    color: deepskyblue;
-    font-size: 14px;
-    padding: 1em;
-    text-decoration: none;
-    -webkit-border-radius: 14px;
-    -moz-border-radius: 14px;
-    border-radius: 7px;
-    -webkit-box-shadow: 0px 1px 4px #000000;
-    -moz-box-shadow: 0px 1px 4px #000000;
-    box-shadow: 0px 1px 4px #000000;
-    border: solid #000000 2px;
-    background: -moz-linear-gradient(top, deepskyblue, deepskyblue);
-}
-
-    button:hover {
-        background: deepskyblue;
-        color: white;
-    }
+*{box-sizing:border-box}
+body{margin:0;background:#10192c;color:#f4f7ff;font:1rem/1.5 system-ui,sans-serif}
+main{width:min(90%,800px);margin:5vh auto}
+header,fieldset{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+header{justify-content:space-between;color:#75e0cc;letter-spacing:.08em;font-size:.82rem}
+h1{font-size:clamp(2rem,5vw,3rem);margin:.5em 0 0}
+p,legend{color:#c1d2ea}
+input[type=file]{display:block;margin-top:.5rem;max-width:100%}
+button,::file-selector-button{border:0;border-radius:.5rem;padding:.8rem 1rem;background:#81ecd6;color:#102334;font-weight:bold;cursor:pointer;margin-right:.5rem}
+button:disabled{opacity:.55;cursor:default}
+video{width:100%;aspect-ratio:16/9;background:#080e1a;border-radius:1rem}
+fieldset{border:0;margin:1rem 0;padding:0}
+legend{margin-bottom:.5rem}
+input{accent-color:#81ecd6}
+:focus-visible{outline:3px solid #ffc678;outline-offset:4px}

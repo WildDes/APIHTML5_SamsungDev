@@ -1,9 +1,22 @@
-# Práctica 4. API’s de HTML5
+# Reproductor de vídeo local
 
-Se propone cargar un fichero de vídeo desde una carpeta local del PC y reproducirlo utilizando las opciones permitidas por el API Media Source.
+Práctica de HTML5, CSS y JavaScript del programa Samsung Desarrolladoras. El navegador reproduce el archivo seleccionado sin enviarlo a un servidor.
 
-El desarrollo debe recoger las siguientes indicaciones:
+## Uso
 
-En la parte inferior del vídeo se colocará una botonera que permita iniciar y parar la reproducción además de subir y bajar el volumen.
-Deberá controlar los errores para que no se puedan cargar ficheros que no sean del tipo correcto.
-Mientras el vídeo se está cargando ha de mostrarse un mensaje de aviso al usuario indicándolo, ya que la operación puede demorarse unos minutos.
+Abre [index.html](index.html) en un navegador moderno y selecciona un vídeo local compatible. Cuando aparezca «Vídeo listo», puedes reproducirlo, pausarlo y ajustar el volumen con el teclado o el ratón.
+
+## Decisiones técnicas
+
+- Una URL temporal de objeto evita convertir el archivo completo a base64. Al cambiar de vídeo se libera la URL anterior.
+- El selector filtra vídeos. El código comprueba el tipo y el tamaño y gestiona los errores de decodificación del navegador.
+- El evento canplay habilita los controles. Los avisos se muestran en una región de estado accesible.
+
+## Prueba manual
+
+1. Comprueba que los controles empiezan desactivados.
+2. Prueba un vídeo compatible, pausa y cambia el volumen entre 0 y 100.
+3. Cancela el selector y comprueba que el vídeo sigue disponible.
+4. Prueba un archivo vacío y un vídeo dañado. Debe aparecer un aviso y ser posible elegir otro archivo.
+
+La compatibilidad con códecs y el control de volumen dependen del navegador y del dispositivo.
